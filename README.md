@@ -21,7 +21,7 @@ A classical ML approach using Histogram of Oriented Gradients (HOG) and Support 
 [Kaggle dataset](https://www.kaggle.com/c/dogs-vs-cats/data)
 download the train and test zip files from above given kaggle link and place that in data folder data after creating it if not available 
 
-## ✅ Run
+## Run
 
 ```bash
 pip install -r requirements.txt
